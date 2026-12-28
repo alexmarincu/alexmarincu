@@ -1,31 +1,55 @@
-# 👋 Hi, I'm Alex
+<p align="center">
+  <img src="assets/banner.svg" alt="Alex Marincu — Embedded & Application SW Team Lead" width="100%">
+</p>
 
-I'm a software developer with professional experience in embedded systems (C programming) and personal experience in developing Android apps (Kotlin). Currently I'm learning desktop and web app development with Python.
+<p align="center">
+  <a href="https://alexmarincu.github.io/">Resume</a> ·
+  <a href="https://github.com/alexmarincu">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/alexmarincu/">LinkedIn</a> ·
+  <a href="mailto:alex.marincu@gmail.com">Email</a>
+</p>
 
-## 🌟 Favorite languages and tools
+## About
 
-![Static Badge](https://img.shields.io/badge/c-blue?style=for-the-badge&logo=c&logoColor=white)
-![Static Badge](https://img.shields.io/badge/kotlin-%23058BC5?style=for-the-badge&logo=kotlin&logoColor=white)
-![Static Badge](https://img.shields.io/badge/python-%23316C9B?style=for-the-badge&logo=python&logoColor=white)
-![Static Badge](https://img.shields.io/badge/git-%23E66525?style=for-the-badge&logo=git&logoColor=white)
-![Static Badge](https://img.shields.io/badge/github-%231C1A1B?style=for-the-badge&logo=github&logoColor=white)
-![Static Badge](https://img.shields.io/badge/linux-%2327272A?style=for-the-badge&logo=linux&logoColor=white)
-![Static Badge](https://img.shields.io/badge/vscode-%23026EC1?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Static Badge](https://img.shields.io/badge/android-%2331b76d?style=for-the-badge&logo=android&logoColor=white)
-![Static Badge](https://img.shields.io/badge/gemini-%238E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Static Badge](https://img.shields.io/badge/kilocode-%23FFD700?style=for-the-badge&logo=visualstudiocode&logoColor=black)
-![Static Badge](https://img.shields.io/badge/openrouter-%23611AD1?style=for-the-badge&logo=openrouter&logoColor=white)
+I lead embedded and application software teams and still write the architecture: firmware for ARM-based systems, RTOS, LVGL touchscreens and precision motion control, plus application-layer software, Python automation and validation tooling. Based in Timișoara, Romania.
 
-## 👨‍💻 Featured repos
+I build in the open and use AI coding agents as part of my daily engineering workflow.
+
+## AI-assisted development
+
+I work with AI coding agents through [OpenCode](https://opencode.ai), wiring custom agents, skills and MCP servers into the toolchain instead of treating the model as a chat window.
+
+![OpenCode](https://img.shields.io/badge/OpenCode-%231e293b?style=for-the-badge&logo=opencode&logoColor=%232dd4bf)
+![MCP](https://img.shields.io/badge/MCP-%231e293b?style=for-the-badge&logo=modelcontextprotocol&logoColor=%232dd4bf)
+![Agents and skills](https://img.shields.io/badge/Agents%20%26%20skills-%231e293b?style=for-the-badge)
+
+- **Custom agents and skills** — reusable playbooks for planning, implementation, testing, documentation and code review.
+- **MCP tooling** — a codebase knowledge graph, browser automation and personal workflow servers.
+- **Spec-driven delivery** — grill the plan, write the spec, split it into tickets, implement in isolated git worktrees, run code review, open a PR — often with several sessions in parallel.
+
+## Stack & tools
+
+![C](https://img.shields.io/badge/c-blue?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/python-%23316C9B?style=for-the-badge&logo=python&logoColor=white)
+![ARM](https://img.shields.io/badge/arm-%230091BD?style=for-the-badge&logo=arm&logoColor=white)
+![RTOS](https://img.shields.io/badge/rtos-%23343b41?style=for-the-badge)
+![LVGL](https://img.shields.io/badge/lvgl-%231e293b?style=for-the-badge&logo=lvgl&logoColor=%232dd4bf)
+![Git](https://img.shields.io/badge/git-%23E66525?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%231C1A1B?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/linux-%2327272A?style=for-the-badge&logo=linux&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-%23026EC1?style=for-the-badge)
+
+## Featured repos
 
 | Repository | Description | Stars | Forks |
 | :--- | :--- | :---: | :---: |
-| [**Cbject**](https://github.com/alexmarincu/Cbject) | OOP framework for standard C99 | ![Stars](https://img.shields.io/github/stars/alexmarincu/cbject?style=flat-square&labelColor=343b41&color=blue&logo=github) | ![Forks](https://img.shields.io/github/forks/alexmarincu/cbject?style=flat-square&labelColor=343b41&color=blue&logo=github) |
-| [**very-simple-kernel**](https://github.com/alexmarincu/very-simple-kernel) | A non-preemptive, run to completion, event driven kernel | ![Stars](https://img.shields.io/github/stars/alexmarincu/very-simple-kernel?style=flat-square&labelColor=343b41&color=blue&logo=github) | ![Forks](https://img.shields.io/github/forks/alexmarincu/very-simple-kernel?style=flat-square&labelColor=343b41&color=blue&logo=github) |
+| [**warblekit**](https://github.com/alexmarincu/warblekit) | Local-first desktop app for musicians: local stem separation and pitch shifting | ![Stars](https://img.shields.io/github/stars/alexmarincu/warblekit?style=flat-square&labelColor=343b41&color=blue&logo=github) | ![Forks](https://img.shields.io/github/forks/alexmarincu/warblekit?style=flat-square&labelColor=343b41&color=blue&logo=github) |
+| [**Cbject**](https://github.com/alexmarincu/Cbject) | OOP framework for standard C99 | ![Stars](https://img.shields.io/github/stars/alexmarincu/Cbject?style=flat-square&labelColor=343b41&color=blue&logo=github) | ![Forks](https://img.shields.io/github/forks/alexmarincu/Cbject?style=flat-square&labelColor=343b41&color=blue&logo=github) |
 | [**c-tool-box**](https://github.com/alexmarincu/c-tool-box) | Various C utility tools | ![Stars](https://img.shields.io/github/stars/alexmarincu/c-tool-box?style=flat-square&labelColor=343b41&color=blue&logo=github) | ![Forks](https://img.shields.io/github/forks/alexmarincu/c-tool-box?style=flat-square&labelColor=343b41&color=blue&logo=github) |
+| [**very-simple-kernel**](https://github.com/alexmarincu/very-simple-kernel) | A non-preemptive, run-to-completion, event-driven kernel | ![Stars](https://img.shields.io/github/stars/alexmarincu/very-simple-kernel?style=flat-square&labelColor=343b41&color=blue&logo=github) | ![Forks](https://img.shields.io/github/forks/alexmarincu/very-simple-kernel?style=flat-square&labelColor=343b41&color=blue&logo=github) |
 | [**tiva-playground**](https://github.com/alexmarincu/tiva-playground) | A playground for Texas Instruments Tiva C Series LaunchPad | ![Stars](https://img.shields.io/github/stars/alexmarincu/tiva-playground?style=flat-square&labelColor=343b41&color=blue&logo=github) | ![Forks](https://img.shields.io/github/forks/alexmarincu/tiva-playground?style=flat-square&labelColor=343b41&color=blue&logo=github) |
-| [**hacker-calculator**](https://github.com/alexmarincu/hacker-calculator) | A calculator that evaluates expressions with hex/binary representations | ![Stars](https://img.shields.io/github/stars/alexmarincu/hacker-calculator?style=flat-square&labelColor=343b41&color=blue&logo=github) | ![Forks](https://img.shields.io/github/forks/alexmarincu/hacker-calculator?style=flat-square&labelColor=343b41&color=blue&logo=github) |
-| [**resume**](https://github.com/alexmarincu/resume) | My resume in AsciiDoc format | ![Stars](https://img.shields.io/github/stars/alexmarincu/resume?style=flat-square&labelColor=343b41&color=blue&logo=github) | ![Forks](https://img.shields.io/github/forks/alexmarincu/resume?style=flat-square&labelColor=343b41&color=blue&logo=github) |
+| [**hacker-calculator-web-app**](https://github.com/alexmarincu/hacker-calculator-web-app) | A calculator that evaluates expressions with hexadecimal and binary representations | ![Stars](https://img.shields.io/github/stars/alexmarincu/hacker-calculator-web-app?style=flat-square&labelColor=343b41&color=blue&logo=github) | ![Forks](https://img.shields.io/github/forks/alexmarincu/hacker-calculator-web-app?style=flat-square&labelColor=343b41&color=blue&logo=github) |
+| [**alexmarincu.github.io**](https://github.com/alexmarincu/alexmarincu.github.io) | My personal resume and portfolio website | ![Stars](https://img.shields.io/github/stars/alexmarincu/alexmarincu.github.io?style=flat-square&labelColor=343b41&color=blue&logo=github) | ![Forks](https://img.shields.io/github/forks/alexmarincu/alexmarincu.github.io?style=flat-square&labelColor=343b41&color=blue&logo=github) |
 
 ## You can help me by sponsoring
 
