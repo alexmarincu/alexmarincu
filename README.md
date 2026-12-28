@@ -11,21 +11,15 @@
 
 ## About
 
-I lead embedded and application software teams and still write the architecture: firmware for ARM-based systems, RTOS, LVGL touchscreens and precision motion control, plus application-layer software, Python automation and validation tooling. Based in Timișoara, Romania.
-
-I build in the open and use AI coding agents as part of my daily engineering workflow.
+I lead an embedded and application software team: firmware for ARM-based systems — RTOS, LVGL touchscreens, precision motion control — and application-layer software, Python automation and validation tooling. Based in Timișoara, Romania.
 
 ## AI-assisted development
 
-I work with AI coding agents through [OpenCode](https://opencode.ai), wiring custom agents, skills and MCP servers into the toolchain instead of treating the model as a chat window.
+I integrate AI agents and skills throughout the development lifecycle — planning, implementation, testing, documentation and code review — using [OpenCode](https://opencode.ai) with MCP servers in my daily workflow.
 
 ![OpenCode](https://img.shields.io/badge/OpenCode-%231e293b?style=for-the-badge&logo=opencode&logoColor=%232dd4bf)
 ![MCP](https://img.shields.io/badge/MCP-%231e293b?style=for-the-badge&logo=modelcontextprotocol&logoColor=%232dd4bf)
 ![Agents and skills](https://img.shields.io/badge/Agents%20%26%20skills-%231e293b?style=for-the-badge)
-
-- **Custom agents and skills** — reusable playbooks for planning, implementation, testing, documentation and code review.
-- **MCP tooling** — a codebase knowledge graph, browser automation and personal workflow servers.
-- **Spec-driven delivery** — grill the plan, write the spec, split it into tickets, implement in isolated git worktrees, run code review, open a PR — often with several sessions in parallel.
 
 ## Stack & tools
 
