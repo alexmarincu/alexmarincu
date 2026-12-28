@@ -15,7 +15,7 @@ I lead an embedded and application software team: firmware for ARM-based systems
 
 ## AI-assisted development
 
-I integrate AI agents and skills throughout the development lifecycle — planning, implementation, testing, documentation and code review — using [OpenCode](https://opencode.ai) with MCP servers in my daily workflow.
+I integrate AI across the development lifecycle — planning, implementation, testing, documentation and code review — using [OpenCode](https://opencode.ai) with MCP servers and agent skills.
 
 ![OpenCode](https://img.shields.io/badge/OpenCode-%231e293b?style=for-the-badge&logo=opencode&logoColor=%232dd4bf)
 ![MCP](https://img.shields.io/badge/MCP-%231e293b?style=for-the-badge&logo=modelcontextprotocol&logoColor=%232dd4bf)
